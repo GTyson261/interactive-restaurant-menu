@@ -9,7 +9,7 @@ body {
   overflow-x: hidden;
 }
 
-/* 🔥 FORCE HIDE REAL CURSOR EVERYWHERE */
+/* FORCE HIDE REAL CURSOR EVERYWHERE */
 body.js-cursor,
 body.js-cursor * {
   cursor: none !important;
